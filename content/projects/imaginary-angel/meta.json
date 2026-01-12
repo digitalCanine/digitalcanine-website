@@ -1,0 +1,15 @@
+{
+  "name": "imaginary-angel",
+  "description": "Security scripts to check overall system health with autofix",
+  "language": "Shell",
+  "github_url": "https://github.com/digitalCanine/imaginary-angel",
+  "homepage_url": "https://github.com/digitalCanine/imaginary-angel",
+  "tags": [
+    "Imaginary",
+    "Linux",
+    "Shell"
+  ],
+  "devlogs": [
+    "devlog-1.md"
+  ]
+}

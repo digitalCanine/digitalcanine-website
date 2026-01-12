@@ -1,0 +1,15 @@
+{
+  "name": "imaginary-linux",
+  "description": "Unconvential Arch based distro focused on efficiency and security",
+  "language": "Shell",
+  "github_url": "https://github.com/digitalCanine/imaginary-linux",
+  "homepage_url": "https://github.com/digitalCanine/imaginary-linux",
+  "tags": [
+    "Imaginary",
+    "Linux",
+    "Shell"
+  ],
+  "devlogs": [
+    "devlog-1.md"
+  ]
+}

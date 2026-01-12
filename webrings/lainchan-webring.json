@@ -1,0 +1,967 @@
+[
+  {
+    "url": "https://digitalcanine.neocities.org",
+    "thumb": "./images/webring/lainchan/digitalcanine.png",
+    "rss": ""
+  },
+  {
+    "url": "https://0x19.org",
+    "thumb": "./images/webring/lainchan/site0x19org.png",
+    "rss": ""
+  },
+  {
+    "url": "https://321cosmica.neocities.org",
+    "thumb": "./images/webring/lainchan/site321cosmicaneocitiesorg.png",
+    "rss": "https://321cosmica.neocities.org/en/cosmica-en.xml"
+  },
+  {
+    "url": "https://3to.moe/",
+    "thumb": "./images/webring/lainchan/site3tomoe.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://3xf.eu/",
+    "thumb": "./images/webring/lainchan/site3xfeu.png",
+    "rss": ""
+  },
+  {
+    "url": "https://aleph-0.neocities.org",
+    "thumb": "./images/webring/lainchan/aleph0neocitiesorg.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://andrei.xyz",
+    "thumb": "./images/webring/lainchan/andreixyz.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://andresz.xyz",
+    "thumb": "./images/webring/lainchan/andreszxyz.png",
+    "rss": "https://andresz.xyz/index.xml"
+  },
+  {
+    "url": "https://angelsaremathematical.neocities.org/",
+    "thumb": "./images/webring/lainchan/angelsaremathematicalneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://antisocial.moe",
+    "thumb": "./images/webring/lainchan/antisocialmoe.png",
+    "rss": ""
+  },
+  {
+    "url": "https://arc86.net",
+    "thumb": "./images/webring/lainchan/arc86net.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://arisu.ee/",
+    "thumb": "./images/webring/lainchan/arisuee.png",
+    "rss": ""
+  },
+  {
+    "url": "https://articexploit.xyz",
+    "thumb": "./images/webring/lainchan/articexploitxyz.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://b4rkod.xyz",
+    "thumb": "./images/webring/lainchan/b4rkodxyz.png",
+    "rss": ""
+  },
+  {
+    "url": "https://bass2nick.com",
+    "thumb": "./images/webring/lainchan/bass2nickcom.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://beedge.neocities.org",
+    "thumb": "./images/webring/lainchan/beedgeneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://bendersteed.tech",
+    "thumb": "./images/webring/lainchan/bendersteedtech.jpg",
+    "rss": "https://bendersteed.tech/feed.xml"
+  },
+  {
+    "url": "https://blackorwhite.neocities.org/",
+    "thumb": "./images/webring/lainchan/blackorwhiteneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://blog.jjakke.com",
+    "thumb": "./images/webring/lainchan/blogjjakkecom.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://blog.shr4pnel.com",
+    "thumb": "./images/webring/lainchan/blogshr4pnelcom.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://cabbagesorter.neocities.org/",
+    "thumb": "./images/webring/lainchan/cabbagesorterneocitiesorg.png",
+    "rss": "https://cabbagesorter.neocities.org/rss.xml"
+  },
+  {
+    "url": "https://catgirlvomit.blog.fc2.com/",
+    "thumb": "./images/webring/lainchan/catgirlvomitblogfc2com.png",
+    "rss": ""
+  },
+  {
+    "url": "https://chaox.ro",
+    "thumb": "./images/webring/lainchan/chaoxro.png",
+    "rss": ""
+  },
+  {
+    "url": "https://chknz.org/",
+    "thumb": "./images/webring/lainchan/chknzorg.gif",
+    "rss": "https://chknz.org/feed.xml"
+  },
+  {
+    "url": "https://cliace.neocities.org",
+    "thumb": "./images/webring/lainchan/cliaceneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://concealed.world",
+    "thumb": "./images/webring/lainchan/concealedworld.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://confusion.codeberg.page/",
+    "thumb": "./images/webring/lainchan/confusioncodebergpage.png",
+    "rss": "https://confusion.codeberg.page/rss.xml"
+  },
+  {
+    "url": "https://www.cozynet.org",
+    "thumb": "./images/webring/lainchan/cozynetorg.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://crusades.neocities.org",
+    "thumb": "./images/webring/lainchan/crusadesneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://crystal.tilde.institute",
+    "thumb": "./images/webring/lainchan/crystaltildeinstitute.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://crystepsi.com/",
+    "thumb": "./images/webring/lainchan/crystepsicom.png",
+    "rss": ""
+  },
+  {
+    "url": "https://ctrl-c.club/~giggles/",
+    "thumb": "./images/webring/lainchan/ctrlcclub.png",
+    "rss": ""
+  },
+  {
+    "url": "https://cult.ist",
+    "thumb": "./images/webring/lainchan/cultist.png",
+    "rss": ""
+  },
+  {
+    "url": "https://cumbia.neocities.org/",
+    "thumb": "./images/webring/lainchan/cumbianeocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://cy-x.net",
+    "thumb": "./images/webring/lainchan/cyxnet.png",
+    "rss": ""
+  },
+  {
+    "url": "https://czar.kalli.st",
+    "thumb": "./images/webring/lainchan/czarkallist.png",
+    "rss": ""
+  },
+  {
+    "url": "https://dalem.foo",
+    "thumb": "./images/webring/lainchan/dalemfoo.png",
+    "rss": ""
+  },
+  {
+    "url": "https://dataswamp.org/~lich",
+    "thumb": "./images/webring/lainchan/dataswamporg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://davidgebski.com//",
+    "thumb": "./images/webring/lainchan/davidgebskicom.png",
+    "rss": ""
+  },
+  {
+    "url": "https://www.davidgebski.nl",
+    "thumb": "./images/webring/lainchan/davidgebskinl.png",
+    "rss": ""
+  },
+  {
+    "url": "https://deadendshrine.online",
+    "thumb": "./images/webring/lainchan/deadendshrineonline.png",
+    "rss": ""
+  },
+  {
+    "url": "https://www.deletia.digital",
+    "thumb": "./images/webring/lainchan/deletiadigital.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://denpa-chan.org",
+    "thumb": "./images/webring/lainchan/denpachanorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://deurist.neocities.org/",
+    "thumb": "./images/webring/lainchan/deuristneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://digilord.neocities.org",
+    "thumb": "./images/webring/lainchan/digilordneocitiesorg.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://digitalvoid.xyz",
+    "thumb": "./images/webring/lainchan/digitalvoidxyz.png",
+    "rss": ""
+  },
+  {
+    "url": "https://diskmagvp.neocities.org/",
+    "thumb": "./images/webring/lainchan/diskmagvpneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://dotto.neocities.org",
+    "thumb": "./images/webring/lainchan/dottoneocitiesorg.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://drfaust.ddns.net",
+    "thumb": "./images/webring/lainchan/drfaustddnsnet.png",
+    "rss": ""
+  },
+  {
+    "url": "https://driftt.neocities.org/",
+    "thumb": "./images/webring/lainchan/drifttneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://e3-l18-3.xyz/",
+    "thumb": "./images/webring/lainchan/e3l183xyz.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://extramundane.xyz",
+    "thumb": "./images/webring/lainchan/extramundanexyz.jpg",
+    "rss": ""
+  },
+  {
+    "url": "https://flammableduck.xyz",
+    "thumb": "./images/webring/lainchan/flammableduckxyz.png",
+    "rss": ""
+  },
+  {
+    "url": "https://foreverliketh.is",
+    "thumb": "./images/webring/lainchan/foreverlikethis.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://forum.agoraroad.com",
+    "thumb": "./images/webring/lainchan/forumagoraroadcom.gif",
+    "rss": ""
+  },
+  {
+    "url": "http://freetext.wz.cz/",
+    "thumb": "./images/webring/lainchan/freetextwzcz.png",
+    "rss": ""
+  },
+  {
+    "url": "https://ful4n.bearblog.dev/",
+    "thumb": "./images/webring/lainchan/ful4nbearblogdev.png",
+    "rss": ""
+  },
+  {
+    "url": "https://galladite.net/~galladite/",
+    "thumb": "./images/webring/lainchan/galladitenet.gif",
+    "rss": "https://galladite.net/~galladite/rss.xml"
+  },
+  {
+    "url": "https://gamajun.neocities.org/",
+    "thumb": "./images/webring/lainchan/gamajunneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://gapandfriends.neocities.org/",
+    "thumb": "./images/webring/lainchan/gapandfriendsneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://gau7ilu.xyz",
+    "thumb": "./images/webring/lainchan/gau7iluxyz.png",
+    "rss": ""
+  },
+  {
+    "url": "https://geartoward.jp.net",
+    "thumb": "./images/webring/lainchan/geartowardjpnet.png",
+    "rss": ""
+  },
+  {
+    "url": "https://getimiskon.neocities.org",
+    "thumb": "./images/webring/lainchan/getimiskonneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://getimiskon.xyz",
+    "thumb": "./images/webring/lainchan/getimiskonxyz.png",
+    "rss": "https://getimiskon.xyz/links.xhtml#webring"
+  },
+  {
+    "url": "https://godcock.neocities.org",
+    "thumb": "./images/webring/lainchan/godcockneocitiesorg.jpg",
+    "rss": ""
+  },
+  {
+    "url": "https://www.goodboyjojo.com",
+    "thumb": "./images/webring/lainchan/goodboyjojocom.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://grafo.zone",
+    "thumb": "./images/webring/lainchan/grafozone.gif",
+    "rss": "https://grafo.zone/index.xml"
+  },
+  {
+    "url": "https://havinganame.neocities.org/",
+    "thumb": "./images/webring/lainchan/havinganameneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://hellishchemicals.neocities.org/friends.html",
+    "thumb": "./images/webring/lainchan/hellishchemicalsneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://hen6003.xyz",
+    "thumb": "./images/webring/lainchan/hen6003xyz.png",
+    "rss": ""
+  },
+  {
+    "url": "https://hiraethxyz.neocities.org",
+    "thumb": "./images/webring/lainchan/hiraethxyzneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://hue.merkoba.com",
+    "thumb": "./images/webring/lainchan/huemerkobacom.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://intr.cx",
+    "thumb": "./images/webring/lainchan/intrcx.png",
+    "rss": ""
+  },
+  {
+    "url": "https://itsevergreen.rip/",
+    "thumb": "./images/webring/lainchan/itsevergreenrip.png",
+    "rss": ""
+  },
+  {
+    "url": "https://jack---91.neocities.org/",
+    "thumb": "./images/webring/lainchan/jack91neocitiesorg.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://jahanrashidi.com",
+    "thumb": "./images/webring/lainchan/jahanrashidicom.png",
+    "rss": ""
+  },
+  {
+    "url": "https://jakes-mail.top",
+    "thumb": "./images/webring/lainchan/jakesmailtop.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://jakesthoughts.xyz",
+    "thumb": "./images/webring/lainchan/jakesthoughtsxyz.gif",
+    "rss": "https://jakesthoughts.xyz/rss.xml"
+  },
+  {
+    "url": "https://jyushimatsu.web.fc2.com/",
+    "thumb": "./images/webring/lainchan/jyushimatsuwebfc2com.png",
+    "rss": ""
+  },
+  {
+    "url": "https://karar.neocities.org/",
+    "thumb": "./images/webring/lainchan/kararneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://kassy.neocities.org",
+    "thumb": "./images/webring/lainchan/kassyneocitiesorg.jpg",
+    "rss": "https://kassy.neocities.org/miscfeed.xml"
+  },
+  {
+    "url": "https://kill-9.xyz",
+    "thumb": "./images/webring/lainchan/kill9xyz.png",
+    "rss": ""
+  },
+  {
+    "url": "https://kirillov.neocities.org",
+    "thumb": "./images/webring/lainchan/kirillovneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://kyubit.neocities.org/",
+    "thumb": "./images/webring/lainchan/kyubitneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://lain.la",
+    "thumb": "./images/webring/lainchan/lainla.png",
+    "rss": ""
+  },
+  {
+    "url": "https://lainch.leibur.eu",
+    "thumb": "./images/webring/lainchan/lainchleibureu.png",
+    "rss": ""
+  },
+  {
+    "url": "https://lainnet.superglobalmegacorp.com/",
+    "thumb": "./images/webring/lainchan/lainnetsuperglobalmegacorpcom.png",
+    "rss": ""
+  },
+  {
+    "url": "https://letsdecentralize.org/",
+    "thumb": "./images/webring/lainchan/letsdecentralizeorg.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://libertywitch.com/",
+    "thumb": "./images/webring/lainchan/libertywitchcom.png",
+    "rss": "https://blog.libertywitch.com/rss.xml"
+  },
+  {
+    "url": "https://lukescabin.neocities.org",
+    "thumb": "./images/webring/lainchan/lukescabinneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://maerk.xyz",
+    "thumb": "./images/webring/lainchan/maerkxyz.png",
+    "rss": ""
+  },
+  {
+    "url": "https://matchaland.net/",
+    "thumb": "./images/webring/lainchan/matchalandnet.png",
+    "rss": ""
+  },
+  {
+    "url": "https://mayvane.day/",
+    "thumb": "./images/webring/lainchan/mayvaneday.png",
+    "rss": ""
+  },
+  {
+    "url": "https://mayvaneday.org",
+    "thumb": "./images/webring/lainchan/mayvanedayorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://mazak.neocities.org",
+    "thumb": "./images/webring/lainchan/mazakneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://microbyte.neocities.org",
+    "thumb": "./images/webring/lainchan/microbyteneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://midnightenjoyer.neocities.org",
+    "thumb": "./images/webring/lainchan/midnightenjoyerneocitiesorg.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://midnightmountain.xyz",
+    "thumb": "./images/webring/lainchan/midnightmountainxyz.png",
+    "rss": ""
+  },
+  {
+    "url": "https://milkyfiles.neocities.org/",
+    "thumb": "./images/webring/lainchan/milkyfilesneocitiesorg.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://minugahana.neocities.org/",
+    "thumb": "./images/webring/lainchan/minugahananeocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://miredo.neocities.org/",
+    "thumb": "./images/webring/lainchan/miredoneocitiesorg.png",
+    "rss": "https://miredo.neocities.org/atom.xml"
+  },
+  {
+    "url": "http://mkultravict.im/",
+    "thumb": "./images/webring/lainchan/mkultravictim.jpg",
+    "rss": ""
+  },
+  {
+    "url": "https://mm4rk3t.neocities.org",
+    "thumb": "./images/webring/lainchan/mm4rk3tneocitiesorg.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://mm4rk3t.xyz",
+    "thumb": "./images/webring/lainchan/mm4rk3txyz.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://monkemanx.github.io",
+    "thumb": "./images/webring/lainchan/monkemanxgithubio.png",
+    "rss": ""
+  },
+  {
+    "url": "https://morituritesalutant.neocities.org/",
+    "thumb": "./images/webring/lainchan/morituritesalutantneocitiesorg.jpg",
+    "rss": ""
+  },
+  {
+    "url": "https://mouseling.net",
+    "thumb": "./images/webring/lainchan/mouselingnet.png",
+    "rss": ""
+  },
+  {
+    "url": "https://my.faith.rip/",
+    "thumb": "./images/webring/lainchan/myfaithrip.png",
+    "rss": ""
+  },
+  {
+    "url": "https://myrdin.cx",
+    "thumb": "./images/webring/lainchan/myrdincx.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://nauxnam.net",
+    "thumb": "./images/webring/lainchan/nauxnamnet.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://navyjoecomics.neocities.org",
+    "thumb": "./images/webring/lainchan/navyjoecomicsneocitiesorg.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://www.neetventures.com",
+    "thumb": "./images/webring/lainchan/neetventurescom.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://nerdbox.neocities.org/",
+    "thumb": "./images/webring/lainchan/nerdboxneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://newdigitalera.org",
+    "thumb": "./images/webring/lainchan/newdigitaleraorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://nightt.neocities.org/",
+    "thumb": "./images/webring/lainchan/nighttneocitiesorg.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://nomadalgia.xyz",
+    "thumb": "./images/webring/lainchan/nomadalgiaxyz.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://nosleepforme.neocities.org/",
+    "thumb": "./images/webring/lainchan/nosleepformeneocitiesorg.png",
+    "rss": "https://nosleepforme.neocities.org/rss.xml"
+  },
+  {
+    "url": "https://nowhere.moe",
+    "thumb": "./images/webring/lainchan/nowheremoe.png",
+    "rss": ""
+  },
+  {
+    "url": "https://oedo808.neocities.org",
+    "thumb": "./images/webring/lainchan/oedo808neocitiesorg.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://omicronsetup.eu",
+    "thumb": "./images/webring/lainchan/omicronsetupeu.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://ophanim.neocities.org/",
+    "thumb": "./images/webring/lainchan/ophanimneocitiesorg.gif",
+    "rss": "https://neocities.org/site/ophanim.rss"
+  },
+  {
+    "url": "https://orizuru.neocities.org/",
+    "thumb": "./images/webring/lainchan/orizuruneocitiesorg.png",
+    "rss": "https://orizuru.neocities.org/atom.xml"
+  },
+  {
+    "url": "https://orkastle.neocities.org",
+    "thumb": "./images/webring/lainchan/orkastleneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://otherdemons.com",
+    "thumb": "./images/webring/lainchan/otherdemonscom.png",
+    "rss": ""
+  },
+  {
+    "url": "https://otherworldgates.neocities.org/",
+    "thumb": "./images/webring/lainchan/otherworldgatesneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://oversteer.xyz/",
+    "thumb": "./images/webring/lainchan/oversteerxyz.png",
+    "rss": ""
+  },
+  {
+    "url": "https://present-time.neocities.org/",
+    "thumb": "./images/webring/lainchan/presenttimeneocitiesorg.jpg",
+    "rss": ""
+  },
+  {
+    "url": "https://progesterone.neocities.org/",
+    "thumb": "./images/webring/lainchan/progesteroneneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://projectsteki.neocities.org",
+    "thumb": "./images/webring/lainchan/projectstekineocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://purplevoid.neocities.org",
+    "thumb": "./images/webring/lainchan/purplevoidneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://qmaury.com/",
+    "thumb": "./images/webring/lainchan/qmaurycom.jpg",
+    "rss": ""
+  },
+  {
+    "url": "https://rainisnot.neocities.org",
+    "thumb": "./images/webring/lainchan/rainisnotneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://redchanit.xyz",
+    "thumb": "./images/webring/lainchan/redchanitxyz.png",
+    "rss": ""
+  },
+  {
+    "url": "https://renew-old.info/",
+    "thumb": "./images/webring/lainchan/renewoldinfo.png",
+    "rss": ""
+  },
+  {
+    "url": "https://risingthumb.xyz",
+    "thumb": "./images/webring/lainchan/risingthumbxyz.png",
+    "rss": "https://risingthumb.xyz/Writing/Blog/index.rss"
+  },
+  {
+    "url": "https://riverbed.foo",
+    "thumb": "./images/webring/lainchan/riverbedfoo.gif",
+    "rss": "https://riverbed.foo/index.xml"
+  },
+  {
+    "url": "https://room4.neocities.org",
+    "thumb": "./images/webring/lainchan/room4neocitiesorg.jpg",
+    "rss": ""
+  },
+  {
+    "url": "https://www.s-config.com",
+    "thumb": "./images/webring/lainchan/sconfigcom.png",
+    "rss": ""
+  },
+  {
+    "url": "https://sadgirlsclub.wtf/",
+    "thumb": "./images/webring/lainchan/sadgirlsclubwtf.png",
+    "rss": ""
+  },
+  {
+    "url": "https://saltorn.neocities.org",
+    "thumb": "./images/webring/lainchan/saltornneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://schizopup.dev",
+    "thumb": "./images/webring/lainchan/schizopupdev.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://scio.icu",
+    "thumb": "./images/webring/lainchan/scioicu.png",
+    "rss": ""
+  },
+  {
+    "url": "https://se7en-site.neocities.org/",
+    "thumb": "./images/webring/lainchan/se7ensiteneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://seapunk.xyz/",
+    "thumb": "./images/webring/lainchan/seapunkxyz.gif",
+    "rss": "https://seapunk.xyz/atom.xml"
+  },
+  {
+    "url": "https://sftn.github.io",
+    "thumb": "./images/webring/lainchan/sftngithubio.png",
+    "rss": ""
+  },
+  {
+    "url": "https://sizeof.cat",
+    "thumb": "./images/webring/lainchan/sizeofcat.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://skumsoft.ltd/slimenet",
+    "thumb": "./images/webring/lainchan/skumsoftltd.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://slushbin.net",
+    "thumb": "./images/webring/lainchan/slushbinnet.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://smolthots.neocities.org",
+    "thumb": "./images/webring/lainchan/smolthotsneocitiesorg.jpg",
+    "rss": ""
+  },
+  {
+    "url": "https://sor.neocities.org/",
+    "thumb": "./images/webring/lainchan/sorneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://spectrum-of-consciousness.neocities.org/",
+    "thumb": "./images/webring/lainchan/spectrumofconsciousnessneocitiesorg.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://splashy.neocities.org",
+    "thumb": "./images/webring/lainchan/splashyneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://swindlesmccoop.github.io/",
+    "thumb": "./images/webring/lainchan/swindlesmccoopgithubio.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://swindlesmccoop.xyz",
+    "thumb": "./images/webring/lainchan/swindlesmccoopxyz.png",
+    "rss": ""
+  },
+  {
+    "url": "https://tard.zone/",
+    "thumb": "./images/webring/lainchan/tardzone.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://thecrypt.neocities.org/",
+    "thumb": "./images/webring/lainchan/thecryptneocitiesorg.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://theminuteman.neocities.org/",
+    "thumb": "./images/webring/lainchan/theminutemanneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://thephilosopherslibrary.neocities.org",
+    "thumb": "./images/webring/lainchan/thephilosopherslibraryneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "http://thepromisedfutureaeons.xyz",
+    "thumb": "./images/webring/lainchan/thepromisedfutureaeonsxyz.png",
+    "rss": ""
+  },
+  {
+    "url": "https://theswissbay.ch/pdf",
+    "thumb": "./images/webring/lainchan/theswissbaych.jpg",
+    "rss": ""
+  },
+  {
+    "url": "https://tilde.club/~parnell",
+    "thumb": "./images/webring/lainchan/tildeclub.png",
+    "rss": ""
+  },
+  {
+    "url": "https://tilde.team/~lemon",
+    "thumb": "./images/webring/lainchan/tildeteam.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://tinfoil-hat.net",
+    "thumb": "./images/webring/lainchan/tinfoilhatnet.png",
+    "rss": "https://blog.tinfoil-hat.net/index.xml"
+  },
+  {
+    "url": "https://tohya.net",
+    "thumb": "./images/webring/lainchan/tohyanet.png",
+    "rss": "https://tohya.net/feed.rss"
+  },
+  {
+    "url": "https://torchan.neocities.org/",
+    "thumb": "./images/webring/lainchan/torchanneocitiesorg.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://torpus.info/",
+    "thumb": "./images/webring/lainchan/torpusinfo.jpg",
+    "rss": ""
+  },
+  {
+    "url": "https://turpelurpeluren.online",
+    "thumb": "./images/webring/lainchan/turpelurpelurenonline.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://tvrrisebvrnea.neocities.org/",
+    "thumb": "./images/webring/lainchan/tvrrisebvrneaneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://ty3r0x.chaox.ro",
+    "thumb": "./images/webring/lainchan/ty3r0xchaoxro.png",
+    "rss": "https://ty3r0x.chaox.ro/blog/atom.xml"
+  },
+  {
+    "url": "https://www.tyxton.net",
+    "thumb": "./images/webring/lainchan/tyxtonnet.png",
+    "rss": ""
+  },
+  {
+    "url": "https://unix.tirol/",
+    "thumb": "./images/webring/lainchan/unixtirol.png",
+    "rss": ""
+  },
+  {
+    "url": "https://unpop.neocities.org",
+    "thumb": "./images/webring/lainchan/unpopneocitiesorg.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://uranus.nekoweb.org",
+    "thumb": "./images/webring/lainchan/uranusnekoweborg.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://urof.net/",
+    "thumb": "./images/webring/lainchan/urofnet.gif",
+    "rss": "https://urof.net/articles/feed.xml + https://urof.net/blog/feed.xml"
+  },
+  {
+    "url": "https://uwcur.neocities.org/",
+    "thumb": "./images/webring/lainchan/uwcurneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://vd1r.neocities.org",
+    "thumb": "./images/webring/lainchan/vd1rneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://vendell.online/",
+    "thumb": "./images/webring/lainchan/vendellonline.gif",
+    "rss": "https://vendell.online/blog/feed.xml"
+  },
+  {
+    "url": "https://vimfag.net/",
+    "thumb": "./images/webring/lainchan/vimfagnet.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://voicedrew.xyz",
+    "thumb": "./images/webring/lainchan/voicedrewxyz.png",
+    "rss": ""
+  },
+  {
+    "url": "https://volta.neocities.org/",
+    "thumb": "./images/webring/lainchan/voltaneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://web.archive.org/web/20240418100522/https://libertywitch.com/",
+    "thumb": "./images/webring/lainchan/webarchiveorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://wired-7.org/wired.html",
+    "thumb": "./images/webring/lainchan/wired7org.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://wiredspace.de/",
+    "thumb": "./images/webring/lainchan/wiredspacede.png",
+    "rss": "https://wiredspace.de/index.xml"
+  },
+  {
+    "url": "https://workingsea.neocities.org",
+    "thumb": "./images/webring/lainchan/workingseaneocitiesorg.png",
+    "rss": ""
+  },
+  {
+    "url": "https://world-playground-deceit.net",
+    "thumb": "./images/webring/lainchan/worldplaygrounddeceitnet.png",
+    "rss": ""
+  },
+  {
+    "url": "https://wotaku.moe",
+    "thumb": "./images/webring/lainchan/wotakumoe.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://xenobyte.xyz",
+    "thumb": "./images/webring/lainchan/xenobytexyz.jpg",
+    "rss": ""
+  },
+  {
+    "url": "https://xerophyte.neocities.org/",
+    "thumb": "./images/webring/lainchan/xerophyteneocitiesorg.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://xiixiixii.xyz",
+    "thumb": "./images/webring/lainchan/xiixiixiixyz.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://xn--z7x.xn--6frz82g",
+    "thumb": "./images/webring/lainchan/xnz7xxn6frz82g.gif",
+    "rss": "https://xn--z7x.xn--6frz82g/blog/rss/"
+  },
+  {
+    "url": "https://www.yo252yo.com/",
+    "thumb": "./images/webring/lainchan/yo252yocom.gif",
+    "rss": ""
+  },
+  {
+    "url": "https://yo252yo.wordpress.com",
+    "thumb": "./images/webring/lainchan/yo252yowordpresscom.gif",
+    "rss": "https://yo252yo.wordpress.com/feed/"
+  },
+  {
+    "url": "https://yukinu.com/",
+    "thumb": "./images/webring/lainchan/yukinucom.gif",
+    "rss": "https://yukinu.com/feed/rss.xml"
+  }
+]

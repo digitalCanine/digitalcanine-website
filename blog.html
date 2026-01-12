@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>blog - [ digitalCanine ]</title>
+  <link rel="icon" type="image/x-icon" href="./images/favicon/faivon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="./images/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="./images/favicon/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href=".images/favicon/android-chrome-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href=".images/favicon/android-chrome-512x512.png">
+  <link rel="stylesheet" href="./css/colors.css">
+  <link rel="stylesheet" href="./css/main.css">
+  <link rel="stylesheet" href="./css/blog.css">
+</head>
+
+<body>
+  <div class="logo">
+    <span class="bracket">[</span>
+    <span class="letter">d</span><span class="letter">i</span><span class="letter">g</span><span
+      class="letter">i</span><span class="letter">t</span><span class="letter">a</span><span
+      class="letter">l</span><span class="letter">C</span><span class="letter">a</span><span
+      class="letter">n</span><span class="letter">i</span><span class="letter">n</span><span class="letter">e</span>
+    <span class="bracket">]</span>
+  </div>
+
+  <nav>
+    <a href="index.html">home</a>
+    <a href="about.html">about</a>
+    <a href="blog.html" class="active">blog</a>
+    <a href="projects.html">projects</a>
+    <a href="webrings.html">webrings</a>
+  </nav>
+
+  <main>
+    <div id="blogList" class="blog-list">
+      <div class="box-title">blog.posts()</div>
+      <div id="postsContainer">
+        <div class="loading">Loading posts</div>
+      </div>
+    </div>
+
+    <div id="singlePost" class="single-post" style="display: none;">
+      <div id="postContent"></div>
+      <a href="blog.html" class="back-link">← back to all posts</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>[ digitalCanine ] - powered by monster, weed, and post-punk</p>
+    <p>view source // embrace the wired // fuck AI // fuck corporate internet</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/4.3.0/marked.min.js"></script>
+
+  <!-- JavaScript -->
+  <script src="./js/config.js"></script>
+  <script src="./js/blog.js"></script>
+</body>
+
+</html>

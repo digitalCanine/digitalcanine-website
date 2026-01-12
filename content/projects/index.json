@@ -1,0 +1,20 @@
+{
+  "projects": [
+    {
+      "folder": "imaginary-linux",
+      "featured": true
+    },
+    {
+      "folder": "imaginary-angel",
+      "featured": false
+    },
+    {
+      "folder": "better-new-tab",
+      "featured": false
+    },
+    {
+      "folder": "universal-colorscheme",
+      "featured": false
+    }
+  ]
+}

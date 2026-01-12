@@ -1,0 +1,15 @@
+{
+  "name": "better-new-tab",
+  "description": "A terminal styled new tab / home page Firefox extension",
+  "language": "Javascript",
+  "github_url": "https://github.com/digitalCanine/better-new-tab",
+  "homepage_url": "https://addons.mozilla.org/en-US/firefox/addon/dc-better-new-tab",
+  "tags": [
+    "Extensions",
+    "Firefox",
+    "Javascript"
+  ],
+  "devlogs": [
+    "devlog-1.md"
+  ]
+}

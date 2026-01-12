@@ -1,0 +1,15 @@
+{
+  "name": "universal-colorscheme",
+  "description": "A Firefox addon that changes the colorscheme of every website ",
+  "language": "Javascript",
+  "github_url": "https://github.com/digitalCanine/universal-colorscheme",
+  "homepage_url": "https://addons.mozilla.org/en-CA/firefox/addon/dc-universal-colorscheme",
+  "tags": [
+    "Extensions",
+    "Firefox",
+    "Javascript"
+  ],
+  "devlogs": [
+    "devlog-1.md"
+  ]
+}

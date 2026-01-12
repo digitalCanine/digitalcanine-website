@@ -1,0 +1,267 @@
+.webrings-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.intro-text {
+  background: rgba(38, 38, 38, 0.5);
+  border: 1px solid var(--border);
+  padding: 20px;
+  margin: 20px 0;
+  line-height: 1.7;
+  border-left: 4px solid var(--primary);
+}
+
+.intro-text p {
+  margin: 10px 0;
+}
+
+#webringsContainer {
+  margin: 30px 0;
+}
+
+.webring {
+  background: rgba(38, 38, 38, 0.5);
+  border: 2px solid var(--border);
+  padding: 25px;
+  margin-bottom: 30px;
+  transition: all 0.3s;
+}
+
+.webring:hover {
+  border-color: var(--primary);
+  box-shadow: var(--glow);
+}
+
+.webring-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--border);
+}
+
+.webring-name {
+  font-size: 1.5em;
+  color: var(--primary);
+  text-shadow: var(--glow);
+}
+
+.webring-link {
+  padding: 8px 15px;
+  background: rgba(175, 185, 121, 0.2);
+  border: 1px solid var(--primary);
+  color: var(--primary);
+  text-decoration: none;
+  transition: all 0.3s;
+  font-size: 0.9em;
+}
+
+.webring-link:hover {
+  background: var(--primary);
+  color: var(--bg);
+  box-shadow: var(--glow);
+}
+
+.webring-description {
+  color: var(--fg);
+  margin-bottom: 20px;
+  line-height: 1.6;
+  font-style: italic;
+}
+
+.sites-count {
+  color: var(--subtle);
+  font-size: 0.9em;
+  margin-bottom: 15px;
+}
+
+.sites-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.site-card {
+  display: block;
+  border: 2px solid var(--border);
+  transition: all 0.3s;
+  overflow: hidden;
+  background: var(--bg);
+  aspect-ratio: 200/40;
+}
+
+.site-card:hover {
+  border-color: var(--primary);
+  box-shadow: var(--glow);
+  transform: translateY(-2px);
+}
+
+.site-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.3s;
+}
+
+.site-card:hover img {
+  transform: scale(1.05);
+}
+
+.sites-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.site-link {
+  display: block;
+  padding: 12px 15px;
+  background: rgba(38, 38, 38, 0.5);
+  border: 1px solid var(--border);
+  color: var(--secondary);
+  text-decoration: none;
+  transition: all 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.site-link::before {
+  content: '→';
+  position: absolute;
+  left: -20px;
+  transition: all 0.3s;
+  color: var(--accent);
+}
+
+.site-link:hover::before {
+  left: 5px;
+}
+
+.site-link:hover {
+  background: rgba(194, 168, 108, 0.2);
+  border-color: var(--secondary);
+  padding-left: 25px;
+  color: var(--accent);
+  text-shadow: var(--glow);
+}
+
+.webring-nav {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  justify-content: center;
+}
+
+.nav-btn {
+  padding: 10px 20px;
+  background: rgba(38, 38, 38, 0.5);
+  border: 1px solid var(--border);
+  color: var(--fg);
+  text-decoration: none;
+  transition: all 0.3s;
+  font-family: 'Courier New', monospace;
+}
+
+.nav-btn:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+  box-shadow: var(--glow);
+}
+
+.nav-btn.prev::before {
+  content: '← ';
+}
+
+.nav-btn.next::after {
+  content: ' →';
+}
+
+.nav-btn.random::before {
+  content: '🎲 ';
+}
+
+.webring-info {
+  background: rgba(38, 38, 38, 0.5);
+  border: 1px solid var(--border);
+  padding: 30px;
+  margin: 40px 0;
+  border-left: 4px solid var(--accent);
+}
+
+.webring-info h2 {
+  color: var(--accent);
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.webring-info p {
+  line-height: 1.7;
+  margin: 12px 0;
+}
+
+/* Badges Section */
+.webring-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 15px;
+  justify-content: center;
+}
+
+.webring-badge {
+  display: inline-block;
+  transition: all 0.3s;
+}
+
+.webring-badge:hover {
+  transform: scale(1.05);
+  filter: brightness(1.2);
+}
+
+.webring-badge img {
+  display: block;
+  border: 2px solid var(--border);
+}
+
+/* No Webrings State */
+.no-webrings {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--subtle);
+}
+
+.no-webrings::before {
+  content: '🔗';
+  display: block;
+  font-size: 3em;
+  margin-bottom: 20px;
+}
+
+.error {
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--subtle);
+  background: rgba(255, 0, 0, 0.1);
+  border: 1px solid rgba(255, 0, 0, 0.3);
+}
+
+@media (max-width: 768px) {
+  .webring-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .sites-list,
+  .sites-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .webring-nav {
+    flex-direction: column;
+  }
+}

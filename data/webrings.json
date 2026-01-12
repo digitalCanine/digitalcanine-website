@@ -1,0 +1,11 @@
+{
+  "webrings": [
+    {
+      "name": "Lainchan Webring",
+      "description": "The collection of webring from the Lainchan.org imageboard",
+      "url": "https://lainchan.org",
+      "dataFile": "./webrings/lainchan-webring.json",
+      "imageFolder": "./images/webring/lainchan/"
+    }
+  ]
+}
